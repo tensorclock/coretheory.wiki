@@ -1,5 +1,5 @@
 <a href="https://youtube.com/playlist?list=PL4x8ryy5XETWpF6Ilyri5MANPGUoRXYt2&si=hdRWMwyhJgTD_9vE" target="_blank">
- <img src="https://i.ytimg.com/vi/Gi16TjUy4rI/oar2.jpg?sqp=-oaymwEYCJUDENAFSFqQAgHyq4qpAwcIARUAAIhC&rs=AOn4CLCx-H5st1B_SMB422oh-_cALLZz-A" alt="Watch the video" width="240" height="180" border="10" />
+ <img src="https://i.ytimg.com/vi/Gi16TjUy4rI/oar2.jpg?sqp=-oaymwEYCJUDENAFSFqQAgHyq4qpAwcIARUAAIhC&rs=AOn4CLCx-H5st1B_SMB422oh-_cALLZz-A" alt="Watch the video"  />
 </a>
 
 introducing former surgeon and current head of Signifier Pharmaceuticals colloquially known as Groping Duck.

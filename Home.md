@@ -1,5 +1,9 @@
 it is understood that CoreTheory is a metaphysics of Memory.
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=nTQUwghvy5Q" target="_blank">
+ <img src="http://img.youtube.com/vi/nTQUwghvy5Q/mqdefault.jpg" alt="Watch the video" width="240" height="180" border="10" />
+</a>
+
 Psychoanalytic experience had already minded the presence of immemorable durations aka autonomous memory formations in the Unconscious.
 
 although Memos were as pertinent as Genomic Datastructure, their conditioned accessibility to the experience of a sexed being, made them less of a celebrated discovery.

@@ -1,0 +1,1 @@
+https://gist.github.com/tensorclock/f13248c39e0007faaca6a5ffe2ddaa46 https://gist.github.com/tensorclock/d1c3a04a16ffecc14569011335185081 https://gist.github.com/tensorclock/8568ac7e5ea1942f035b8accfabe420f
